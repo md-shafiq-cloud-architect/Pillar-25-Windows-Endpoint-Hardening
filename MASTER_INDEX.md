@@ -1,4 +1,4 @@
-# Pillar-25-Windows-Endpoint-Hardening — MASTER INDEX
+# Pillar-25-Windows-Endpoint-Hardening — MASTER INDEX & ARCHITECTURE MAP
 
 | Subject Folder | Code File | Security Control Topic | Linked Notes | Search Keywords |
 | :--- | :--- | :--- | :--- | :--- |
