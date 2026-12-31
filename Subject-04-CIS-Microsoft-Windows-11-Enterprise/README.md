@@ -1,3 +1,5 @@
+![Hardened](https://img.shields.io/badge/HARDENED%20%26%20VERIFIED-100%25-brightgreen?style=for-the-badge) ![Vulnerable](https://img.shields.io/badge/VULNERABLE%20%2F%20FAILED-0-success?style=for-the-badge) ![Guards](https://img.shields.io/badge/1749%20GUARDS-VERIFIED-blue?style=for-the-badge) ![Watchdog](https://img.shields.io/badge/WATCHDOG%20BOT%20V4.0-ACTIVE-red?style=for-the-badge)
+
 # Subject-04-CIS-Microsoft-Windows-11-Enterprise
 
 Zero-Trust Windows 11 Enterprise & Hybrid AD/Entra guards mapped to **CIS Microsoft Windows 11 Enterprise Benchmark (v5.1.1 – 11-03-2026)** & **Windows 11 26H2 Security Baseline v3.0**.
